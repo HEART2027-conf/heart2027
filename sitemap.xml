@@ -1,17 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<!-- replace WEBSITE with the address where this site is being hosted -->
    <url>
-       <loc>WEBSITE</loc>
+       <loc>https://heart2027-conf.github.io/heart2027/</loc>
    </url>
    <url>
-       <loc>WEBSITE/registration</loc>
+       <loc>https://heart2027-conf.github.io/heart2027/registration/</loc>
    </url>
    <url>
-       <loc>WEBSITE/program</loc>
+       <loc>https://heart2027-conf.github.io/heart2027/program/</loc>
    </url>
    <url>
-       <loc>WEBSITE/venue</loc>
+       <loc>https://heart2027-conf.github.io/heart2027/venue/</loc>
    </url>
-</urlset> 
-
+   <url>
+       <loc>https://heart2027-conf.github.io/heart2027/cfp/</loc>
+   </url>
+</urlset>
